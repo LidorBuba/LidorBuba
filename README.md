@@ -2,6 +2,9 @@
 
 | App | What it does |
 | --- | --- |
+| [**Screenshot Text Finder**](https://github.com/LidorBuba/screenshot-text-finder) | Finds a screenshot by a word that was in it. |
+| [**Gaming Settings Check**](https://github.com/LidorBuba/gaming-settings-check) | Finds settings that hold your games back. |
+| [**Running App Guide**](https://github.com/LidorBuba/running-app-guide) | Explains what's running on your PC, and what you can close. |
 | [**Game Space Finder**](https://github.com/LidorBuba/game-space-finder) | Lists your installed games from every launcher, biggest first. |
 | [**Startup App Guide**](https://github.com/LidorBuba/startup-app-guide) | Explains what opens when your PC starts, and what you can turn off. |
 | [**Game Screenshot Sorter**](https://github.com/LidorBuba/game-screenshot-sorter) | Puts your screenshots and clips into a folder for each game. |
