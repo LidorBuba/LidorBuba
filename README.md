@@ -2,7 +2,10 @@
 
 | App | What it does |
 | --- | --- |
-| [**Video Size Fixer**](https://github.com/LidorBuba/video-size-fixer) | Shrinks videos until they fit, such as in Discord. |
+| [**Game Space Finder**](https://github.com/LidorBuba/game-space-finder) | Lists your installed games from every launcher, biggest first. |
+| [**Startup App Guide**](https://github.com/LidorBuba/startup-app-guide) | Explains what opens when your PC starts, and what you can turn off. |
+| [**Game Screenshot Sorter**](https://github.com/LidorBuba/game-screenshot-sorter) | Puts your screenshots and clips into a folder for each game. |
+| [**Video Size Fixer**](https://github.com/LidorBuba/video-size-fixer) | Cuts and shrinks videos until they fit, such as in Discord. |
 | [**Folder Soundboard**](https://github.com/LidorBuba/folder-soundboard) | Plays your sounds when you press a key, in any app. |
 | [**Gamedev Cleaner**](https://github.com/LidorBuba/gamedev-cleaner) | Frees up disk space by clearing folders Unreal, Unity and Godot can rebuild. |
 | [**Ledge Pets**](https://github.com/LidorBuba/ledge-pets) | Tiny pets that walk around your Windows desktop. |
